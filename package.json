@@ -2,7 +2,7 @@
   "name": "netstack",
   "displayName": "Netstack Theme",
   "description": "VSCode theme inspired by Cyberpunk 2077",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "engines": {
     "vscode": "^1.0.0"
   },
@@ -26,9 +26,34 @@
   "contributes": {
     "themes": [
       {
-        "label": "netstack",
+        "id": "netstack",
+        "label": "Netstack Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/netstack-color-theme.json"
+      },
+      {
+        "id": "netstack-hc",
+        "label": "Netstack High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/netstack-hc-color-theme.json"
+      },
+      {
+        "id": "netstack-red",
+        "label": "Netstack Red",
+        "uiTheme": "vs-dark",
+        "path": "./themes/netstack-red-color-theme.json"
+      },
+      {
+        "id": "netstack-yellow",
+        "label": "Netstack Yellow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/netstack-yellow-color-theme.json"
+      },
+      {
+        "id": "netstack-blue",
+        "label": "Netstack Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/netstack-blue-color-theme.json"
       }
     ]
   }

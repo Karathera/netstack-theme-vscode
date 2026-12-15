@@ -4,6 +4,19 @@ All notable changes to the "netstack" extension will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v0.2.0 - (2026-12-15)
+
+### Added
+
+- Netstack High Contrast, Netstack Red, Netstack Yellow and Netstack Blue themes
+- `tools/build.py` generates every theme from `palette.json` (shared with the JetBrains theme) and checks contrast and colorblind separation first
+
+### Changed
+
+- The base theme is now labeled "Netstack Dark" (its id is still `netstack`, so existing settings keep working)
+- Syntax colors use the tuned Netstack palette: slightly adjusted shades of the same red, magenta, cyan, orange, yellow and green
+- Keywords are bold (operators are not) as a non-color cue
+
 ## v0.1.2 - (2024-12-19)
 
 ### Changed

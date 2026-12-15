@@ -1,0 +1,275 @@
+{
+  "min_delta_e": 15.0,
+  "variants": {
+    "dark": {
+      "name": "Netstack Dark",
+      "file": "NetstackDark",
+      "min_contrast": 4.5,
+      "min_contrast_comment": 4.5,
+      "bg": "#0F0F0F",
+      "fg": "#CBCBCB",
+      "accent": "#FF0500",
+      "tokens": {
+        "keyword": {
+          "color": "#FF0500",
+          "style": "bold"
+        },
+        "function": {
+          "color": "#FF30F2",
+          "style": null
+        },
+        "type": {
+          "color": "#22EBFF",
+          "style": null
+        },
+        "string": {
+          "color": "#FF914A",
+          "style": null
+        },
+        "constant": {
+          "color": "#F5F444",
+          "style": null
+        },
+        "comment": {
+          "color": "#03D27B",
+          "style": "italic"
+        },
+        "variable": {
+          "color": "#FFFFFF",
+          "style": null
+        }
+      },
+      "ui": {
+        "panel": "#0F0F0F",
+        "panel_alt": "#1E1E1E",
+        "border": "#2B2B2B",
+        "fg_muted": "#9D9D9D",
+        "selection": "#800000",
+        "selection_inactive": "#3A1414",
+        "editor_selection": "#33353A",
+        "caret_row": "#171717",
+        "line_number": "#FF9600",
+        "diff_inserted": "#232B14",
+        "diff_deleted": "#3C0C0C",
+        "diff_modified": "#0E2A36",
+        "line_number_active": "#22EBFF"
+      }
+    },
+    "hc": {
+      "name": "Netstack High Contrast",
+      "file": "NetstackHighContrast",
+      "min_contrast": 7.0,
+      "min_contrast_comment": 7.0,
+      "bg": "#000000",
+      "fg": "#BDBDBD",
+      "accent": "#FF6A64",
+      "tokens": {
+        "keyword": {
+          "color": "#FF6A64",
+          "style": "bold"
+        },
+        "function": {
+          "color": "#FF5CF5",
+          "style": null
+        },
+        "type": {
+          "color": "#3DEEFF",
+          "style": null
+        },
+        "string": {
+          "color": "#FFA461",
+          "style": null
+        },
+        "constant": {
+          "color": "#F3F259",
+          "style": null
+        },
+        "comment": {
+          "color": "#1BD18C",
+          "style": "italic"
+        },
+        "variable": {
+          "color": "#FFFFFF",
+          "style": null
+        }
+      },
+      "ui": {
+        "panel": "#000000",
+        "panel_alt": "#141414",
+        "border": "#5C5C5C",
+        "fg_muted": "#C8C8C8",
+        "selection": "#A00000",
+        "selection_inactive": "#4A1010",
+        "editor_selection": "#3F4247",
+        "caret_row": "#0B0B0B",
+        "line_number": "#FFA733",
+        "diff_inserted": "#22380F",
+        "diff_deleted": "#520000",
+        "diff_modified": "#0F3348",
+        "line_number_active": "#3DEEFF"
+      }
+    },
+    "red": {
+      "name": "Netstack Red",
+      "file": "NetstackRed",
+      "min_contrast": 4.5,
+      "min_contrast_comment": 4.5,
+      "bg": "#130A0B",
+      "fg": "#CBCBCB",
+      "accent": "#FF0500",
+      "tokens": {
+        "keyword": {
+          "color": "#FF0500",
+          "style": "bold"
+        },
+        "function": {
+          "color": "#FF30F2",
+          "style": null
+        },
+        "type": {
+          "color": "#22EBFF",
+          "style": null
+        },
+        "string": {
+          "color": "#FF914A",
+          "style": null
+        },
+        "constant": {
+          "color": "#F5F444",
+          "style": null
+        },
+        "comment": {
+          "color": "#03D27B",
+          "style": "italic"
+        },
+        "variable": {
+          "color": "#FFFFFF",
+          "style": null
+        }
+      },
+      "ui": {
+        "panel": "#100809",
+        "panel_alt": "#221214",
+        "border": "#3A1A1E",
+        "fg_muted": "#9D9D9D",
+        "selection": "#800000",
+        "selection_inactive": "#3A1414",
+        "editor_selection": "#3E1A1F",
+        "caret_row": "#1D1012",
+        "line_number": "#7A3A40",
+        "diff_inserted": "#1E2A14",
+        "diff_deleted": "#3C0C0C",
+        "diff_modified": "#2A1030",
+        "line_number_active": "#FF0500"
+      }
+    },
+    "yellow": {
+      "name": "Netstack Yellow",
+      "file": "NetstackYellow",
+      "min_contrast": 4.5,
+      "min_contrast_comment": 4.5,
+      "bg": "#121109",
+      "fg": "#CBCBCB",
+      "accent": "#F5E400",
+      "tokens": {
+        "keyword": {
+          "color": "#FF1D01",
+          "style": "bold"
+        },
+        "function": {
+          "color": "#FF30F2",
+          "style": null
+        },
+        "type": {
+          "color": "#22EBFF",
+          "style": null
+        },
+        "string": {
+          "color": "#FF914A",
+          "style": null
+        },
+        "constant": {
+          "color": "#F5F444",
+          "style": null
+        },
+        "comment": {
+          "color": "#03D27B",
+          "style": "italic"
+        },
+        "variable": {
+          "color": "#FFFFFF",
+          "style": null
+        }
+      },
+      "ui": {
+        "panel": "#0F0E07",
+        "panel_alt": "#211F10",
+        "border": "#3A3718",
+        "fg_muted": "#9D9D9D",
+        "selection": "#5C5500",
+        "selection_inactive": "#2E2B0C",
+        "editor_selection": "#3A3712",
+        "caret_row": "#1C1A10",
+        "line_number": "#7E7830",
+        "diff_inserted": "#1E2A10",
+        "diff_deleted": "#3C0F0A",
+        "diff_modified": "#2A2810",
+        "line_number_active": "#F5E400"
+      }
+    },
+    "blue": {
+      "name": "Netstack Blue",
+      "file": "NetstackBlue",
+      "min_contrast": 4.5,
+      "min_contrast_comment": 4.5,
+      "bg": "#080D16",
+      "fg": "#CBCBCB",
+      "accent": "#2D9BFF",
+      "tokens": {
+        "keyword": {
+          "color": "#FF0500",
+          "style": "bold"
+        },
+        "function": {
+          "color": "#FF30F2",
+          "style": null
+        },
+        "type": {
+          "color": "#22EBFF",
+          "style": null
+        },
+        "string": {
+          "color": "#FF914A",
+          "style": null
+        },
+        "constant": {
+          "color": "#F5F444",
+          "style": null
+        },
+        "comment": {
+          "color": "#03D27B",
+          "style": "italic"
+        },
+        "variable": {
+          "color": "#FFFFFF",
+          "style": null
+        }
+      },
+      "ui": {
+        "panel": "#060A12",
+        "panel_alt": "#111A2A",
+        "border": "#1C2A40",
+        "fg_muted": "#9D9D9D",
+        "selection": "#0A3A7A",
+        "selection_inactive": "#0C2244",
+        "editor_selection": "#16304F",
+        "caret_row": "#0F1622",
+        "line_number": "#3F6A9E",
+        "diff_inserted": "#0F2A20",
+        "diff_deleted": "#330C14",
+        "diff_modified": "#0E2A48",
+        "line_number_active": "#2D9BFF"
+      }
+    }
+  }
+}
